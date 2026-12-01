@@ -1,1 +1,1 @@
-hi hi !! i luv interactions and everything feel free to talk to me if im online !! (if i am idle i probably will not respond) you can look at my website if you wish but it doesnt have that much info on me ^^
+hello my name is anemone. i like to sit around in this game and im usually  scared to talk to people (or afk) but i really really appreciate any interactions ok... take a look at <a href="https://sorbecci.moe">my website</a> maybe (it doesnt have anything about me i just think its cool) or send me something on <a href="sorbecci.straw.page">strawpage</a>
